@@ -12,7 +12,7 @@ Start here. This is the alternate-universe continuity, not a claim about officia
 
 ## Navigation
 - [[Renji Yukimori]] · [[Master Tsumori]] · [[Northern Hashira]] · [[Central Corps Cast]]
-- [[Frost Breathing]] · [[Frost Forms]] · [[Summit Breathing]] · [[Winter's Antlers]] · [[Demon Slayer Mark]]
+- [[Frost Breathing]] · [[Frost Forms]] · [[Summit Breathing]] · [[Summit Forms]] · [[Winter's Antlers]] · [[Demon Slayer Mark]]
 - [[Northern Branch]] · [[Mount Natagumo]] · [[Butterfly Mansion]] · [[Uzui Estate]]
 - [[Timeline]] · [[Spider Mountain Mission]] · [[Recovery and Training]] · [[Current Scene]]
 - [[Relationships]] · [[Personal Effects and Habits]] · [[Continuity Ledger]]
